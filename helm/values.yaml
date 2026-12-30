@@ -7,7 +7,7 @@ replicaCount: 1
 
 # This sets the container image more information can be found here: https://kubernetes.io/docs/concepts/containers/images/
 nginx:
-  repository: abdelalitouil/sandbox
+  repository: medidaoud/sandbox
   port: 80
   # This sets the pull policy for images.
   pullPolicy: IfNotPresent
@@ -23,7 +23,7 @@ nginx:
       port: http
 
 php:
-  repository: abdelalitouil/sandbox
+  repository: medidaoud/sandbox
   port: 9000
   # This sets the pull policy for images.
   pullPolicy: IfNotPresent
@@ -38,7 +38,7 @@ php:
 
 # This is for the secrets for pulling an image from a private repository more information can be found here: https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/
 imagePullSecrets:
-  - name: dockerhub
+  - name: dockerhub-med
 # This is to override the chart name.
 nameOverride: ""
 fullnameOverride: ""

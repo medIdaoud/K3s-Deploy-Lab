@@ -15,7 +15,7 @@ A small PHP application deployed to a K3s cluster with Docker, Helm, and GitHub 
 - Docker
 - Helm CLI for local chart validation (the workflow installs the latest Helm)
 - A running K3s cluster with Traefik enabled
-- A Docker Hub repository, e.g. `abdelalitouil/sandbox`
+- A Docker Hub repository, e.g. `medidaoud/sandbox`
 - A DNS name and a public IP address for the K3s server
 
 ## Deploy with GitHub Actions
@@ -23,8 +23,8 @@ A small PHP application deployed to a K3s cluster with Docker, Helm, and GitHub 
 The workflow runs on pushes to `main` and can also be started manually from the **Actions** tab. It builds and pushes these images:
 
 ```text
-abdelalitouil/sandbox:php-<commit-sha>
-abdelalitouil/sandbox:nginx-<commit-sha>
+medidaoud/sandbox:php-<commit-sha>
+medidaoud/sandbox:nginx-<commit-sha>
 ```
 
 It then deploys Helm release `app` to the `default` namespace, using the images built for that commit.
